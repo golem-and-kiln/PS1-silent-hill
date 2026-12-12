@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "ps1-silent-hill",
+  "gameKey": "silent-hill",
+  "displayTitle": "Silent Hill",
+  "platform": "ps1",
+  "platformLabel": "PlayStation",
+  "releaseDate": "1999-02-23",
+  "releaseYear": "1999",
+  "developer": "Team Silent",
+  "publisher": "Konami",
+  "genre": "Survival Horror",
+  "summary": "Silent Hill is a 1999 survival horror game developed by Team Silent for PlayStation, following Harry Mason as he searches a fog-shrouded town for his missing daughter Cheryl.",
+  "libretroSystem": "Sony_-_PlayStation",
+  "libretroName": "Silent Hill (USA)",
+  "wikipediaSlug": "Silent_Hill_(video_game)"
+}
