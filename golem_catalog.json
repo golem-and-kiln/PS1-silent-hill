@@ -10,8 +10,9 @@
   "developer": "Team Silent",
   "publisher": "Konami",
   "genre": "Survival Horror",
-  "summary": "Silent Hill is a 1999 survival horror game developed by Team Silent for PlayStation, following Harry Mason as he searches a fog-shrouded town for his missing daughter Cheryl.",
+  "summary": "Silent Hill is a 1999 survival horror game developed by Team Silent and published by Konami for PlayStation, following Harry Mason as he searches a fog-shrouded town for his missing daughter Cheryl.",
   "libretroSystem": "Sony_-_PlayStation",
   "libretroName": "Silent Hill (USA)",
-  "wikipediaSlug": "Silent_Hill_(video_game)"
+  "wikipediaSlug": "Silent_Hill_(video_game)",
+  "steamGridDbGameId": 37313
 }
