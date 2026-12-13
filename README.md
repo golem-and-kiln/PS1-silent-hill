@@ -5,7 +5,7 @@
 
 ---
 
-**`sh1ps1-golem`** is the private Golem repository for **Silent Hill** (PS1 / SLUS-00707), housing the native PC port source tree (`pc_port/` + `PsyCross`), underlying decompilation C/header sources (`src/`, `include/`), and custom SheeshFr / Golem gameplay, HUD, and input enhancements for **Golem Play**.
+**`sh1ps1-golem`** is the private Golem repository for **Silent Hill** (PS1 / SLUS-00707), housing the native PC port source tree (`pc_port/` + `PsyCross`), underlying decompilation C/header sources (`src/`, `include/`), and custom SheeshFr / Golem gameplay, HUD, and input enhancements for **Golem**.
 
 ## Upstream Attribution
 
@@ -29,7 +29,7 @@ On top of the upstream native PC port, this workspace includes custom gameplay, 
 - `pc_port/` — Native C/C++ PC port source (`src/`, `include/`, `PsyCross/`, `launcher/`, `localization/`, `build_gen/`, `assets/`, `CMakeLists.txt`, `build.bat`, `build.sh`).
 - `src/`, `include/` — Underlying PlayStation decompilation C sources and headers required by CMake (`DECOMP_DIR`).
 - `docs/porting_docs/` — Native PC port and high-FPS porting architecture notes.
-- `golem_catalog.json` / `.golem-published.json` — Golem Build & Golem Play catalog metadata.
+- `golem_catalog.json` / `.golem-published.json` — Kiln & Golem catalog metadata.
 
 ## Building Locally (Windows — MSYS2 MinGW64 + Ninja)
 
