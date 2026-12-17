@@ -1,12 +1,12 @@
 {
-    "gameKey":  "silent-hill",
-    "rawTitle":  "Silent Hill",
-    "displayTitle":  "Silent Hill",
-    "platform":  "ps1",
-    "repoName":  "sh1ps1",
-    "repoUrl":  "https://github.com/Golem-and-Kiln/sh1ps1",
-    "isFork":  false,
-    "isPlayable":  false,
-    "upstreamUrl":  "https://github.com/SlickAmogus/silent-hill-decomp",
-    "lastSyncedUtc":  "2026-12-17T02:22:03Z"
+  "gameKey": "silent-hill",
+  "rawTitle": "Silent Hill",
+  "displayTitle": "Silent Hill",
+  "platform": "ps1",
+  "repoName": "sh1ps1",
+  "repoUrl": "https://github.com/Golem-and-Kiln/sh1ps1",
+  "isFork": true,
+  "isPlayable": false,
+  "upstreamUrl": "https://github.com/SlickAmogus/silent-hill-decomp",
+  "lastSyncedUtc": "2026-12-17T02:22:03Z"
 }

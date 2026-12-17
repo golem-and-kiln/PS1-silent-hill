@@ -115,7 +115,7 @@ endif()
 # =============================================================================
 # Source files - decomp game code
 # =============================================================================
-set(DECOMP_DIR "${CMAKE_SOURCE_DIR}/../Kiln Decomp")
+set(DECOMP_DIR "${CMAKE_SOURCE_DIR}/../silent-hill-decomp" CACHE PATH "Path to upstream silent-hill-decomp checkout")
 
 # Main executable sources (exclude PSX-specific files)
 file(GLOB MAIN_SOURCES

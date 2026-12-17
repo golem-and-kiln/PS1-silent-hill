@@ -1,3 +1,0 @@
-    {
-      .isEndOfArray = true,
-    },

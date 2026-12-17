@@ -1,5 +1,0 @@
-    // Chara_Kaufmann
-    {
-    },
-    {
-    },
