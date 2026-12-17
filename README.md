@@ -1,6 +1,8 @@
 <div align="center">
-  <h1>Silent Hill (PS1) &mdash; Kiln Decomp &amp; Modded PC Port</h1>
+  <h1>Silent Hill (PS1)</h1>
+  <h3>Kiln Decomp &amp; Golem PC Port</h3>
   <p>Vibe coded &amp; customized by <a href="https://github.com/sheeshfr"><b>SheeshFr</b></a></p>
+  <p><a href="https://github.com/Golem-and-Kiln/golem"><b>Play it via Golem NOW!</b></a></p>
 </div>
 
 ---
@@ -10,7 +12,7 @@
 | Folder | Purpose |
 |---|---|
 | **[`Kiln Decomp/`](Kiln%20Decomp/)** | Underlying PlayStation 1 C decompilation sources and headers (`src/`, `include/`, `docs/`) required by CMake (`DECOMP_DIR`), kept separate from PC port code. |
-| **[`Modded PC Port/`](Modded%20PC%20Port/)** | Native C/C++ PC port source (`src/`, `include/`, `PsyCross/`, `launcher/`, `localization/`, `CMakeLists.txt`, `build.bat`, `build.sh`) and custom gameplay/UX enhancements for **Golem**. |
+| **[`Golem PC Port/`](Golem%20PC%20Port/)** | Native C/C++ PC port source (`src/`, `include/`, `PsyCross/`, `launcher/`, `localization/`, `CMakeLists.txt`, `build.bat`, `build.sh`) and custom gameplay/UX enhancements for **Golem**. |
 
 ## Upstream Attribution
 
@@ -20,7 +22,7 @@
 ## Building Locally (Windows &mdash; MSYS2 MinGW64 + Ninja)
 
 `cmd
-cd "Modded PC Port"
+cd "Golem PC Port"
 build.bat
 `
 
